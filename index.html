@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Horizon Hotel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+    <div class="logo">DELUXE HOTEL</div>
+    
+    <input type="checkbox" id="menu-toggle">
+    
+    <label for="menu-toggle" class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#rooms">Rooms</a></li>
+        <li><a href="checkout.html">My Booking</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+            
+    </header>
+
+    <section class="hero">
+        <h1>Find Your Perfect Stay</h1>
+        <div class="booking-container">
+            <form id="booking-form">
+                <div class="input-group">
+                    <label>Check-in</label>
+                    <input type="date" id="checkin" required>
+                </div>
+                <div class="input-group">
+                    <label>Check-out</label>
+                    <input type="date" id="checkout" required>
+                </div>
+                <div class="input-group">
+                    <label>Guests</label>
+                    <input type="number" min="1" value="1" id="guests">
+                </div>
+                <button type="submit" class="book-btn">Check Availability</button>
+                <div id="booking-summary" class="summary-box" style="display: none;">
+    <p>Total Nights: <span id="total-nights">0</span></p>
+    <p>Estimated Total: <strong>$<span id="total-price">0</span></strong></p>
+</div>
+            </form>
+        </div>
+    </section>
+
+    <section id="rooms" class="room-section">
+    <h2>Luxury Living in the Heart of Thika</h2>
+    <h2>Near Mount Kenya University</h2>
+    <div class="room-grid" id="room-grid">
+    <div class="room-card">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=500&q=80" alt="Standard Room">
+        <div class="room-info" style="padding: 20px; text-align: left;">
+            <h3>Standard Room</h3>
+            <p>Perfect for solo travelers or couples.</p>
+            <p class="price" style="color: #e67e22; font-weight: bold; font-size: 1.2rem;">Ksh 5,000 / night</p>
+            <a href="checkout.html?room=Standard+Room&price=5000" class="book-btn" style="display: block; text-decoration: none; text-align: center; margin-top: 10px;">Book Now</a>
+        </div>
+    </div>
+
+    <div class="room-card">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=500&q=80" alt="Deluxe Suite">
+        <div class="room-info" style="padding: 20px; text-align: left;">
+            <h3>Deluxe Suite</h3>
+            <p>Spacious luxury with a premium view.</p>
+            <p class="price" style="color: #e67e22; font-weight: bold; font-size: 1.2rem;">Ksh 12,000 / night</p>
+            <a href="checkout.html?room=Deluxe+Suite&price=12000" class="book-btn" style="display: block; text-decoration: none; text-align: center; margin-top: 10px;">Book Now</a>
+        </div>
+    </div>
+</div>
+</section>
+    </section>
+  
+       <section id="contact" class="contact-section">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2>Contact Us</h2>
+            <p>Have questions? We’re here to help you plan your perfect stay.</p>
+            
+            <div class="contact-details">
+                <p>📍 123 Luxury Lane, Seaside Heights, FL</p>
+                <p>📞 +1 (555) LUXE-STAY</p>
+                <p>✉️ info@luxehotel.com</p>
+            </div>
+
+            <div class="social-icons">
+                <span>Facebook</span> | <span>Instagram</span> | <span>Twitter</span>
+            </div>
+        </div>
+
+        <div class="map-container">
+            <iframe 
+                src=https://maps.app.goo.gl/Rasb2J78KtivEgS880000000000!5m2!1sen!2sus" 
+                width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+        </div>
+    </div>
+</section>
+    </div>
+</section>
+
+    <button id="backToTop" class="back-to-top" title="Go to top">&#8593;</button>
+    <footer style="background: #2c3e50; color: white; text-align: center; padding: 20px; font-size: 0.9rem;">
+    <p>&copy; 2026 Luxe Hotel & Resorts. All rights reserved.</p>
+</footer>
+
+    
+</body>
+</html>

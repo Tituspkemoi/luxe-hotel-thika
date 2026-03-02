@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Your Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="checkout-page">
+
+    <div class="checkout-wrapper">
+        <div class="checkout-container">
+            <h2>Guest Information</h2>
+            <p class="subtitle">Please enter your details to finalize the reservation.</p>
+            
+            <form id="payment-form">
+                <div class="input-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" placeholder="e.g. Alex Smith" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="alex@example.com" required>
+                </div>
+
+                <div class="payment-details">
+                    <h3>Payment Method</h3>
+                    <div class="input-group">
+                        <label for="card-num">Card Number</label>
+                        <input type="text" id="card-num" placeholder="0000 0000 0000 0000" maxlength="19">
+                    </div>
+                    
+                    <div class="small-inputs">
+                        <div class="input-group">
+                            <label for="expiry">Expiry (MM/YY)</label>
+                            <input type="text" id="expiry" placeholder="MM/YY" maxlength="5">
+                        </div>
+                        <div class="input-group">
+                            <label for="cvv">CVV</label>
+                            <input type="text" id="cvv" placeholder="123" maxlength="4">
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="book-btn">Confirm Reservation</button>
+            </form>
+        </div>
+
+        <aside class="booking-summary">
+            <h3>Reservation Summary</h3>
+            <div class="summary-line">
+                <span>Room Type:</span>
+                <strong>Deluxe Suite</strong>
+            </div>
+            <div class="summary-line">
+                <span>Check-in:</span>
+                <strong>Oct 12, 2026</strong>
+            </div>
+            <hr>
+            <div class="summary-total">
+                <span>Total Amount:</span>
+                <span class="price">Calculating...</span>
+            </div>
+        </aside>
+    </div>
+    <script src="checkout.js"></script>
+    <div id="success-modal" class="modal-overlay">
+    <div class="modal-content">
+        <div class="success-icon">✔</div>
+        <h2>Booking Confirmed!</h2>
+        <p>Thank you, <span id="user-name-display">Guest</span>!</p>
+        <div class="print-only-details">
+            <p><strong>Reservation:</strong> <span id="print-room">Deluxe Suite</span></p>
+            <p><strong>Date:</strong> <span id="print-date">Oct 12, 2026</span></p>
+        </div>
+        <p class="modal-subtext">A confirmation email has been sent to your inbox.</p>
+        <button onclick="window.location.href='index.html'" class="home-btn">Return Home</button>
+    </div>
+</div>
+
+   
+</body>
+</html>
